@@ -50,3 +50,5 @@ Para actualizar los datos, cambia la ruta del Excel en Transformar datos > Confi
 👤 Autor
 
 Jorge Andrés Márquez Acosta
+
+anexo: https://docs.google.com/spreadsheets/d/1YgXovUi4VdQfu5QhspnlCnhqwkCooljd/edit?usp=sharing&ouid=101939238939983072949&rtpof=true&sd=true
